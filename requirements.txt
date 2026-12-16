@@ -1,0 +1,10 @@
+PyQt6
+psutil
+pycaw
+comtypes
+winrt-runtime
+winrt-Windows.Foundation
+winrt-Windows.Media
+winrt-Windows.Media.Control
+winrt-Windows.Storage
+winrt-Windows.Storage.Streams
