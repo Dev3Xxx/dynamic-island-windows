@@ -1,26 +1,23 @@
 # Dynamic Island для Windows 10/11
 <img width="1275" height="637" alt="image" src="https://github.com/user-attachments/assets/4d420821-ae54-45ec-ba2f-4f49a1a7ef2f" />
 
-«Остров» как на iPhone сверху экрана: плеер, звонки Discord/Telegram, таймер, громкость, зарядка.
+The "island" is like on an iPhone on top of the screen: player, Discord/Telegram calls, timer, volume, charging.
 
-## Установка
-1. Установите [Python 3](https://www.python.org/downloads/) (галочка **Add python.exe to PATH**).
-2. Скачайте проект (Code → Download ZIP) и распакуйте в постоянную папку.
-3. Запустите `install.bat`. Дальше для запуска — `run.bat`.
+## Installation
+1. Install [Python 3](https://www.python.org/downloads /) (check mark **Add python.exe to PATH**).
+2. Download the project (Code → Download ZIP) and unzip it to a permanent folder.
+3. Run `install.bat'. Next to run — `run.bat'.
 
-## Управление
-- ЛКМ — развернуть / свернуть.
-- ПКМ — таймер, тест звонка, автозапуск, выход.
+## Management
+- LMB — expand / collapse.
+- PCM timer, ringer test, auto—start, exit.
 
-## Звонки
-Ловятся только те, о которых приложение шлёт уведомление Windows. Включите уведомления для Discord/Telegram
-(в Telegram — системные уведомления Windows). Проверка: `.venv\Scripts\python dynamic_island.py --debug`.
-Discord: принять Ctrl+Enter, отклонить Esc. Telegram: кнопки только открывают окно.
+## CALLS ARE TEMPORARILY UNAVAILABLE
 
-Приложение локально читает базу уведомлений Windows и никуда её не отправляет
-(картинки аватарок по ссылкам из уведомлений скачиваются).
+The application reads the Windows notification database locally and does not send it anywhere
+(the avatar images are downloaded from the notification links).
 
-Свои аватарки: `avatars/<имя контакта>.png`.
+Your avatars: `avatars/<contact name>.png`.
 
-## Удаление
-Отключите автозапуск в меню, выйдите и удалите папку.
+## Deletion
+Disable autorun in the menu, exit and delete the folder.
