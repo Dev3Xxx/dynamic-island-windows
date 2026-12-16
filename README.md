@@ -14,10 +14,5 @@ The "island" is like on an iPhone on top of the screen: player, Discord/Telegram
 
 ## CALLS ARE TEMPORARILY UNAVAILABLE
 
-The application reads the Windows notification database locally and does not send it anywhere
-(the avatar images are downloaded from the notification links).
-
-Your avatars: `avatars/<contact name>.png`.
-
 ## Deletion
 Disable autorun in the menu, exit and delete the folder.
