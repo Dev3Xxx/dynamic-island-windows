@@ -1,4 +1,5 @@
 # 🏝️ Dynamic Island для Windows
+<img width="1275" height="637" alt="image" src="https://github.com/user-attachments/assets/73656e93-3e39-46f6-bc7b-70c5b9414680" />
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-blue) ![Python 3](https://img.shields.io/badge/Python-3-yellow) ![License MIT](https://img.shields.io/badge/License-MIT-green)
 
