@@ -1,4 +1,4 @@
-# Dynamic Island для Windows 10/11
+# Dynamic Island for Windows 10/11
 <img width="1275" height="637" alt="image" src="https://github.com/user-attachments/assets/4d420821-ae54-45ec-ba2f-4f49a1a7ef2f" />
 
 The "island" is like on an iPhone on top of the screen: player, Discord/Telegram calls, timer, volume, charging.
